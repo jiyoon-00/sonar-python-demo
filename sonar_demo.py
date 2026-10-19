@@ -177,6 +177,14 @@ def main():
     print(make_receipt_for_web(order))
     print("모바일 영수증 동일:", make_receipt_for_mobile(order) == make_receipt_for_web(order))
 
+def demo_exam_result(score):
+    if score >= 60:
+        return "합격"
+    elif score >= 60:
+        return "재시험"
+    else:
+        return "불합격"
+
 
 if __name__ == "__main__":
     main()
