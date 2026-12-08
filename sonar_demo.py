@@ -180,10 +180,7 @@ def main():
 def demo_exam_result(score):
     if score >= 60:
         return "합격"
-    elif score >= 60:
-        return "재시험"
-    else:
-        return "불합격"
+    return "불합격"
 
 if __name__ == "__main__":
     main()
